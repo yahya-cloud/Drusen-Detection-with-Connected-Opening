@@ -1,0 +1,22 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = false
+name = "pip_conf_index_global"
+
+[packages]
+opencv-python = "*"
+numpy = "*"
+jupyter = "*"
+scikit-image = "*"
+matplotlib = "*"
+pandas = "*"
+ipympl = "*"
+ipywidgets = "*"
+scikit-learn = "*"
+fundus-image-toolbox = "*"
+maples-dr = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
