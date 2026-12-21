@@ -11,22 +11,16 @@ This project uses Python 3.11 and Pipenv. The dependency list lives in `Pipfile`
 pip install pipenv
 ```
 
-3. From the project root, create the virtual environment and install the locked packages:
-
-```bash
-pipenv install --python 3.11
-```
-
-4. Activate the environment:
+3. Activate the environment:
 
 ```bash
 pipenv shell
 ```
 
-5. Start Jupyter and open a notebook:
+4. From the project root, create the virtual environment and install the locked packages:
 
 ```bash
-pipenv run jupyter notebook
+pipenv install --python 3.11
 ```
 
 You can also run a script inside the environment without activating it:
