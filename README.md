@@ -1,4 +1,4 @@
-# DDCOP
+# Drusen Detection with Connected Opening
 
 ## Setup with Python and Pipenv
 
